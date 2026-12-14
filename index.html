@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Mushoku Tensei: Legacy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Spectral&display=swap" rel="stylesheet"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#120c07"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>⚔ Mushoku Tensei: Legacy</h1><div id="top"></div>
+<div id="saves"><select id="slot"><option>1</option><option>2</option><option>3</option></select>
+<button onclick="saveGame()">Сохранить</button><button onclick="loadGame()">Загрузить</button><button onclick="newGame()">Новая жизнь</button></div></header>
+<nav id="tabs"></nav><main id="view"></main><div id="story"></div>
+<script src="script.js"></script><script>if("serviceWorker" in navigator&&location.protocol.indexOf("http")==0)navigator.serviceWorker.register("sw.js")</script></body></html>
